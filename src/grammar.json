@@ -386,6 +386,10 @@
       "members": [
         {
           "type": "SYMBOL",
+          "name": "_lb"
+        },
+        {
+          "type": "SYMBOL",
           "name": "item"
         },
         {
@@ -400,10 +404,6 @@
             "content": {
               "type": "SEQ",
               "members": [
-                {
-                  "type": "SYMBOL",
-                  "name": "_redent"
-                },
                 {
                   "type": "SYMBOL",
                   "name": "item"
