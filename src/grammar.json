@@ -391,6 +391,10 @@
           "members": [
             {
               "type": "SYMBOL",
+              "name": "_line_start_check"
+            },
+            {
+              "type": "SYMBOL",
               "name": "item"
             },
             {
