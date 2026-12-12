@@ -64,10 +64,6 @@
                   {
                     "type": "SYMBOL",
                     "name": "term"
-                  },
-                  {
-                    "type": "SYMBOL",
-                    "name": "_multiline"
                   }
                 ]
               },
@@ -79,6 +75,10 @@
                 }
               }
             ]
+          },
+          {
+            "type": "SYMBOL",
+            "name": "_multiline"
           },
           {
             "type": "REPEAT1",
