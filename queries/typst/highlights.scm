@@ -80,7 +80,7 @@
   field: (ident) @variable.member)
 
 (call
-  item: (ident) @function.call)
+  item: (_) @function.call)
 
 ; text
 (text) @spell
