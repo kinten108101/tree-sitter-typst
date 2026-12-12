@@ -95,10 +95,11 @@ module.exports = grammar({
 
 		_multiline: $ => prec.left(seq(
 			$.list_of_items,
+      $._termination,
 		)),
 
     _line_content: $ => prec.right(choice(
-			seq($._multiline, repeat($._markup)),
+			$._multiline,
       seq(choice($.section, $.term), repeat($._markup)),
       repeat1($._markup),
     )),
