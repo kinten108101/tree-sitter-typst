@@ -10,10 +10,16 @@ const SP = /[\t\x20\xa0\u1680\u2000-\u200a\u202f\u205f\u3000]/;
 
 // document as a whole, or what is inside content delimiter
 function content($) {
-  return seq(
-    $._line_start_check,
-    repeat(choice($._content_lb, $._line_content)),
-  );
+  return choice(
+		seq(
+			$._line_start_check,
+			repeat(choice($._content_lb, $._line_content)),
+		),
+		seq(
+			$._line_start_check,
+			$._multiline
+		)
+	);
 }
 
 // content inside emph or strong delimiters
@@ -93,8 +99,12 @@ module.exports = grammar({
   rules: {
     source_file: $ => content($),
 
+		_multiline: $ => prec.right(choice(
+      $.list_of_items,
+		)),
+
     _line_content: $ => prec.right(choice(
-      seq(choice($.section, $.item, $.term), repeat($._markup)),
+      seq(choice($.section, $.term), repeat($._markup)),
       repeat1($._markup),
     )),
 
@@ -137,6 +147,9 @@ module.exports = grammar({
     ))),
 
     _indented: $ => seq($._indent, inside($), $._dedent),
+		list_of_items: $ => seq(
+			repeat1($.item)
+		),
     item: $ => seq(
       alias($._token_item, '-'),
       $._barrier,

@@ -1893,15 +1893,15 @@
           "named": true
         },
         {
-          "type": "item",
-          "named": true
-        },
-        {
           "type": "label",
           "named": true
         },
         {
           "type": "linebreak",
+          "named": true
+        },
+        {
+          "type": "list_of_items",
           "named": true
         },
         {
@@ -2485,15 +2485,15 @@
           "named": true
         },
         {
-          "type": "item",
-          "named": true
-        },
-        {
           "type": "label",
           "named": true
         },
         {
           "type": "linebreak",
+          "named": true
+        },
+        {
+          "type": "list_of_items",
           "named": true
         },
         {
@@ -3392,15 +3392,15 @@
           "named": true
         },
         {
-          "type": "item",
-          "named": true
-        },
-        {
           "type": "label",
           "named": true
         },
         {
           "type": "linebreak",
+          "named": true
+        },
+        {
+          "type": "list_of_items",
           "named": true
         },
         {
@@ -4008,15 +4008,15 @@
           "named": true
         },
         {
-          "type": "item",
-          "named": true
-        },
-        {
           "type": "label",
           "named": true
         },
         {
           "type": "linebreak",
+          "named": true
+        },
+        {
+          "type": "list_of_items",
           "named": true
         },
         {
@@ -4749,6 +4749,21 @@
           }
         ]
       }
+    }
+  },
+  {
+    "type": "list_of_items",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "item",
+          "named": true
+        }
+      ]
     }
   },
   {
@@ -6428,15 +6443,15 @@
           "named": true
         },
         {
-          "type": "item",
-          "named": true
-        },
-        {
           "type": "label",
           "named": true
         },
         {
           "type": "linebreak",
+          "named": true
+        },
+        {
+          "type": "list_of_items",
           "named": true
         },
         {
@@ -6522,15 +6537,15 @@
           "named": true
         },
         {
-          "type": "item",
-          "named": true
-        },
-        {
           "type": "label",
           "named": true
         },
         {
           "type": "linebreak",
+          "named": true
+        },
+        {
+          "type": "list_of_items",
           "named": true
         },
         {
@@ -7119,15 +7134,15 @@
             "named": true
           },
           {
-            "type": "item",
-            "named": true
-          },
-          {
             "type": "label",
             "named": true
           },
           {
             "type": "linebreak",
+            "named": true
+          },
+          {
+            "type": "list_of_items",
             "named": true
           },
           {
@@ -7194,15 +7209,15 @@
           "named": true
         },
         {
-          "type": "item",
-          "named": true
-        },
-        {
           "type": "label",
           "named": true
         },
         {
           "type": "linebreak",
+          "named": true
+        },
+        {
+          "type": "list_of_items",
           "named": true
         },
         {
@@ -7633,7 +7648,8 @@
   },
   {
     "type": "comment",
-    "named": true
+    "named": true,
+    "extra": true
   },
   {
     "type": "context",
