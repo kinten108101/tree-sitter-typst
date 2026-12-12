@@ -145,7 +145,7 @@ module.exports = grammar({
 			$._content_lb,
 			prec.left(repeat1(seq(
 				$.item,
-				prec.right(choice($._lb, $._content_lb)),
+				prec.left(choice($._lb, $._content_lb)),
 			))),
 		),
     item: $ => seq(
