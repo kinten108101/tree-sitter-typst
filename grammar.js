@@ -95,7 +95,7 @@ module.exports = grammar({
 
 		_multiline: $ => prec.left(seq(
 			$.list_of_items,
-			optional($._content_lb),
+			$._content_lb0,
 		)),
 
     _line_content: $ => prec.right(choice(
@@ -113,6 +113,7 @@ module.exports = grammar({
     _lb: $ => LB,
     // a line break in a content context
     _content_lb: $ => seq(optional($._redent), choice($.parbreak, $._lb), $._line_start_check),
+    _content_lb0: $ => seq(optional($._redent), choice($.parbreak, $._lb)),
 
     linebreak: $ => /\\/,
     quote: $ => /"|'/,
