@@ -385,6 +385,14 @@
       "type": "SEQ",
       "members": [
         {
+          "type": "SYMBOL",
+          "name": "item"
+        },
+        {
+          "type": "SYMBOL",
+          "name": "_lb"
+        },
+        {
           "type": "PREC_LEFT",
           "value": 0,
           "content": {
