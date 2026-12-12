@@ -79,6 +79,10 @@
 (tagged
   field: (ident) @variable.member)
 
+(field
+	"." @constant
+	)
+
 (call
   item: (_) @function.call)
 
