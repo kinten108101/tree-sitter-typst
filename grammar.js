@@ -10,13 +10,13 @@ const SP = /[\t\x20\xa0\u1680\u2000-\u200a\u202f\u205f\u3000]/;
 
 // document as a whole, or what is inside content delimiter
 function content($) {
-  return choice(
+  return prec.right(choice(
+		$._multiline,
 		seq(
 			$._line_start_check,
 			repeat(choice($._content_lb, $._line_content)),
 		),
-		$._multiline
-	);
+	));
 }
 
 // content inside emph or strong delimiters
