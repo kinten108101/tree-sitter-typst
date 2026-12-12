@@ -386,37 +386,41 @@
       ]
     },
     "list_of_items": {
-      "type": "SEQ",
-      "members": [
-        {
-          "type": "SYMBOL",
-          "name": "_content_lb"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "item"
-        },
-        {
-          "type": "PREC_LEFT",
-          "value": 0,
-          "content": {
-            "type": "REPEAT1",
+      "type": "PREC_LEFT",
+      "value": 0,
+      "content": {
+        "type": "SEQ",
+        "members": [
+          {
+            "type": "SYMBOL",
+            "name": "_content_lb"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "item"
+          },
+          {
+            "type": "PREC_LEFT",
+            "value": 0,
             "content": {
-              "type": "SEQ",
-              "members": [
-                {
-                  "type": "SYMBOL",
-                  "name": "_content_lb"
-                },
-                {
-                  "type": "SYMBOL",
-                  "name": "item"
-                }
-              ]
+              "type": "REPEAT1",
+              "content": {
+                "type": "SEQ",
+                "members": [
+                  {
+                    "type": "SYMBOL",
+                    "name": "_content_lb"
+                  },
+                  {
+                    "type": "SYMBOL",
+                    "name": "item"
+                  }
+                ]
+              }
             }
           }
-        }
-      ]
+        ]
+      }
     },
     "item": {
       "type": "SEQ",
