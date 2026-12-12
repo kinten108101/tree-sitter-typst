@@ -142,10 +142,10 @@ module.exports = grammar({
 
     _indented: $ => seq($._indent, inside($), $._dedent),
 		list_of_items: $ => seq(
-			$._content_lb,
+			$._lb,
 			prec.left(repeat1(seq(
 				$.item,
-				$._content_lb,
+				$._lb,
 			))),
 		),
     item: $ => seq(
