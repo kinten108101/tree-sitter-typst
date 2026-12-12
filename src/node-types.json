@@ -4760,75 +4760,7 @@
       "required": true,
       "types": [
         {
-          "type": "code",
-          "named": true
-        },
-        {
-          "type": "emph",
-          "named": true
-        },
-        {
           "type": "item",
-          "named": true
-        },
-        {
-          "type": "label",
-          "named": true
-        },
-        {
-          "type": "linebreak",
-          "named": true
-        },
-        {
-          "type": "list_of_items",
-          "named": true
-        },
-        {
-          "type": "math",
-          "named": true
-        },
-        {
-          "type": "parbreak",
-          "named": true
-        },
-        {
-          "type": "quote",
-          "named": true
-        },
-        {
-          "type": "raw_blck",
-          "named": true
-        },
-        {
-          "type": "raw_span",
-          "named": true
-        },
-        {
-          "type": "ref",
-          "named": true
-        },
-        {
-          "type": "section",
-          "named": true
-        },
-        {
-          "type": "shorthand",
-          "named": true
-        },
-        {
-          "type": "strong",
-          "named": true
-        },
-        {
-          "type": "term",
-          "named": true
-        },
-        {
-          "type": "text",
-          "named": true
-        },
-        {
-          "type": "url",
           "named": true
         }
       ]

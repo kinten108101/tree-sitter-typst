@@ -98,8 +98,7 @@ module.exports = grammar({
 		)),
 
     _line_content: $ => prec.right(choice(
-      seq(choice($.section, $.term), repeat($._markup)),
-			$._multiline,
+      seq(choice($.section, $.term, $._multiline), repeat($._markup)),
       repeat1($._markup),
     )),
 
@@ -143,9 +142,9 @@ module.exports = grammar({
 
     _indented: $ => seq($._indent, inside($), $._dedent),
 		list_of_items: $ => seq(
-			$.item, prec.left(repeat($._markup)),
+			$.item,
 			prec.left(repeat1(seq(
-				$.item, prec.left(repeat($._markup))
+				$.item
 			)))
 		),
     item: $ => seq(

@@ -60,6 +60,10 @@
                   {
                     "type": "SYMBOL",
                     "name": "term"
+                  },
+                  {
+                    "type": "SYMBOL",
+                    "name": "_multiline"
                   }
                 ]
               },
@@ -71,10 +75,6 @@
                 }
               }
             ]
-          },
-          {
-            "type": "SYMBOL",
-            "name": "_multiline"
           },
           {
             "type": "REPEAT1",
@@ -392,17 +392,6 @@
           "type": "PREC_LEFT",
           "value": 0,
           "content": {
-            "type": "REPEAT",
-            "content": {
-              "type": "SYMBOL",
-              "name": "_markup"
-            }
-          }
-        },
-        {
-          "type": "PREC_LEFT",
-          "value": 0,
-          "content": {
             "type": "REPEAT1",
             "content": {
               "type": "SEQ",
@@ -410,17 +399,6 @@
                 {
                   "type": "SYMBOL",
                   "name": "item"
-                },
-                {
-                  "type": "PREC_LEFT",
-                  "value": 0,
-                  "content": {
-                    "type": "REPEAT",
-                    "content": {
-                      "type": "SYMBOL",
-                      "name": "_markup"
-                    }
-                  }
                 }
               ]
             }
