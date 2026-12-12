@@ -52,6 +52,10 @@
         "type": "CHOICE",
         "members": [
           {
+            "type": "SYMBOL",
+            "name": "_multiline"
+          },
+          {
             "type": "SEQ",
             "members": [
               {
@@ -75,10 +79,6 @@
                 }
               }
             ]
-          },
-          {
-            "type": "SYMBOL",
-            "name": "_multiline"
           },
           {
             "type": "REPEAT1",
