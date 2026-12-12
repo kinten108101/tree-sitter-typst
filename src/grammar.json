@@ -35,8 +35,17 @@
         "type": "CHOICE",
         "members": [
           {
-            "type": "SYMBOL",
-            "name": "list_of_items"
+            "type": "SEQ",
+            "members": [
+              {
+                "type": "SYMBOL",
+                "name": "list_of_items"
+              },
+              {
+                "type": "SYMBOL",
+                "name": "_content_lb"
+              }
+            ]
           }
         ]
       }
@@ -393,10 +402,6 @@
           "name": "item"
         },
         {
-          "type": "SYMBOL",
-          "name": "_content_lb"
-        },
-        {
           "type": "PREC_LEFT",
           "value": 0,
           "content": {
@@ -406,11 +411,11 @@
               "members": [
                 {
                   "type": "SYMBOL",
-                  "name": "item"
+                  "name": "_content_lb"
                 },
                 {
                   "type": "SYMBOL",
-                  "name": "_content_lb"
+                  "name": "item"
                 }
               ]
             }
