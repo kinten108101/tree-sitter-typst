@@ -385,10 +385,6 @@
       "type": "SEQ",
       "members": [
         {
-          "type": "SYMBOL",
-          "name": "_content_lb"
-        },
-        {
           "type": "PREC_LEFT",
           "value": 0,
           "content": {
@@ -398,11 +394,11 @@
               "members": [
                 {
                   "type": "SYMBOL",
-                  "name": "item"
+                  "name": "_content_lb"
                 },
                 {
                   "type": "SYMBOL",
-                  "name": "_content_lb"
+                  "name": "item"
                 }
               ]
             }
