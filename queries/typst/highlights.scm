@@ -71,6 +71,7 @@
 
 (math "$" @operator)
 "#" @operator
+"#" @keyword
 "end" @operator
 
 (escape) @constant.character.escape
