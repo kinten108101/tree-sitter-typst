@@ -401,21 +401,8 @@
                   "name": "item"
                 },
                 {
-                  "type": "PREC_LEFT",
-                  "value": 0,
-                  "content": {
-                    "type": "CHOICE",
-                    "members": [
-                      {
-                        "type": "SYMBOL",
-                        "name": "_lb"
-                      },
-                      {
-                        "type": "SYMBOL",
-                        "name": "_content_lb"
-                      }
-                    ]
-                  }
+                  "type": "SYMBOL",
+                  "name": "_content_lb"
                 }
               ]
             }
