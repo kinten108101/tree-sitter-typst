@@ -4,7 +4,7 @@
   "word": "_identifier",
   "rules": {
     "source_file": {
-      "type": "PREC_RIGHT",
+      "type": "PREC_LEFT",
       "value": 0,
       "content": {
         "type": "CHOICE",
@@ -241,7 +241,7 @@
           "value": "text"
         },
         {
-          "type": "PREC_RIGHT",
+          "type": "PREC_LEFT",
           "value": 0,
           "content": {
             "type": "CHOICE",
@@ -413,8 +413,20 @@
             "name": "_line_start_check"
           },
           {
-            "type": "SYMBOL",
-            "name": "item"
+            "type": "SEQ",
+            "members": [
+              {
+                "type": "SYMBOL",
+                "name": "item"
+              },
+              {
+                "type": "REPEAT",
+                "content": {
+                  "type": "SYMBOL",
+                  "name": "_markup"
+                }
+              }
+            ]
           }
         ]
       }
@@ -2789,7 +2801,7 @@
           "value": "["
         },
         {
-          "type": "PREC_RIGHT",
+          "type": "PREC_LEFT",
           "value": 0,
           "content": {
             "type": "CHOICE",

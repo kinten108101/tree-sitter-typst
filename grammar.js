@@ -10,7 +10,7 @@ const SP = /[\t\x20\xa0\u1680\u2000-\u200a\u202f\u205f\u3000]/;
 
 // document as a whole, or what is inside content delimiter
 function content($) {
-  return prec.right(choice(
+  return prec.left(choice(
 		$._multiline,
 		seq(
 			$._line_start_check,
@@ -146,7 +146,7 @@ module.exports = grammar({
     _indented: $ => seq($._indent, inside($), $._dedent),
 		list_of_items: $ => repeat1(seq(
 			$._line_start_check,
-			$.item
+      seq($.item, repeat($._markup)),
 		)),
     item: $ => seq(
       alias($._token_item, '-'),
