@@ -37,6 +37,10 @@
           {
             "type": "SYMBOL",
             "name": "list_of_items"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "_termination"
           }
         ]
       }
@@ -48,20 +52,8 @@
         "type": "CHOICE",
         "members": [
           {
-            "type": "SEQ",
-            "members": [
-              {
-                "type": "SYMBOL",
-                "name": "_multiline"
-              },
-              {
-                "type": "REPEAT",
-                "content": {
-                  "type": "SYMBOL",
-                  "name": "_markup"
-                }
-              }
-            ]
+            "type": "SYMBOL",
+            "name": "_multiline"
           },
           {
             "type": "SEQ",
