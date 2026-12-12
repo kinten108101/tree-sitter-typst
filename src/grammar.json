@@ -29,7 +29,7 @@
       ]
     },
     "_multiline": {
-      "type": "PREC_LEFT",
+      "type": "PREC_RIGHT",
       "value": 0,
       "content": {
         "type": "SEQ",
@@ -386,7 +386,7 @@
       ]
     },
     "list_of_items": {
-      "type": "PREC_LEFT",
+      "type": "PREC_RIGHT",
       "value": 0,
       "content": {
         "type": "SEQ",
@@ -400,7 +400,7 @@
             "name": "item"
           },
           {
-            "type": "PREC_LEFT",
+            "type": "PREC_RIGHT",
             "value": 0,
             "content": {
               "type": "REPEAT1",
