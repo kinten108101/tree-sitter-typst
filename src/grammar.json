@@ -386,7 +386,7 @@
       "members": [
         {
           "type": "SYMBOL",
-          "name": "_lb"
+          "name": "item"
         },
         {
           "type": "PREC_LEFT",
@@ -398,11 +398,11 @@
               "members": [
                 {
                   "type": "SYMBOL",
-                  "name": "item"
+                  "name": "_lb"
                 },
                 {
                   "type": "SYMBOL",
-                  "name": "_lb"
+                  "name": "item"
                 }
               ]
             }
