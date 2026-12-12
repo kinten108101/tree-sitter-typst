@@ -95,7 +95,6 @@ module.exports = grammar({
 
 		_multiline: $ => prec.left(seq(
 			$.list_of_items,
-			$._redent,
 		)),
 
     _line_content: $ => prec.right(choice(

@@ -37,10 +37,6 @@
           {
             "type": "SYMBOL",
             "name": "list_of_items"
-          },
-          {
-            "type": "SYMBOL",
-            "name": "_redent"
           }
         ]
       }
