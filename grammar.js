@@ -93,8 +93,9 @@ module.exports = grammar({
   rules: {
     source_file: $ => content($),
 
-		_multiline: $ => prec.right(choice(
-      $.list_of_items,
+		_multiline: $ => prec.left(seq(
+			$.list_of_items,
+			$._content_lb,
 		)),
 
     _line_content: $ => prec.right(choice(
@@ -142,12 +143,11 @@ module.exports = grammar({
 
     _indented: $ => seq($._indent, inside($), $._dedent),
 		list_of_items: $ => seq(
-			$._lb,
+			$._content_lb,
 			$.item,
-			$._lb,
 			prec.left(repeat1(seq(
+				$._content_lb,
 				$.item,
-				$._lb,
 			))),
 		),
     item: $ => seq(

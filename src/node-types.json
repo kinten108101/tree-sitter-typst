@@ -4762,6 +4762,10 @@
         {
           "type": "item",
           "named": true
+        },
+        {
+          "type": "parbreak",
+          "named": true
         }
       ]
     }

@@ -29,14 +29,18 @@
       ]
     },
     "_multiline": {
-      "type": "PREC_RIGHT",
+      "type": "PREC_LEFT",
       "value": 0,
       "content": {
-        "type": "CHOICE",
+        "type": "SEQ",
         "members": [
           {
             "type": "SYMBOL",
             "name": "list_of_items"
+          },
+          {
+            "type": "SYMBOL",
+            "name": "_content_lb"
           }
         ]
       }
@@ -386,15 +390,11 @@
       "members": [
         {
           "type": "SYMBOL",
-          "name": "_lb"
+          "name": "_content_lb"
         },
         {
           "type": "SYMBOL",
           "name": "item"
-        },
-        {
-          "type": "SYMBOL",
-          "name": "_lb"
         },
         {
           "type": "PREC_LEFT",
@@ -406,11 +406,11 @@
               "members": [
                 {
                   "type": "SYMBOL",
-                  "name": "item"
+                  "name": "_content_lb"
                 },
                 {
                   "type": "SYMBOL",
-                  "name": "_lb"
+                  "name": "item"
                 }
               ]
             }
