@@ -423,7 +423,7 @@
           "name": "item"
         },
         {
-          "type": "PREC_LEFT",
+          "type": "PREC_RIGHT",
           "value": 0,
           "content": {
             "type": "REPEAT1",
