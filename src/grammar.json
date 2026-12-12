@@ -40,6 +40,10 @@
           },
           {
             "type": "SYMBOL",
+            "name": "_redent"
+          },
+          {
+            "type": "SYMBOL",
             "name": "_content_lb0"
           }
         ]
