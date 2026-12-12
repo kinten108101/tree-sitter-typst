@@ -416,10 +416,6 @@
       "members": [
         {
           "type": "SYMBOL",
-          "name": "_content_lb"
-        },
-        {
-          "type": "SYMBOL",
           "name": "item"
         },
         {
