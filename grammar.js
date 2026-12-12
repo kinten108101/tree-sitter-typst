@@ -145,6 +145,7 @@ module.exports = grammar({
 		list_of_items: $ => seq(
 			$.item,
 			prec.left(repeat1(seq(
+				$._content_lb,
 				$.item
 			)))
 		),
