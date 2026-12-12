@@ -46,6 +46,7 @@
   "let"
   "set"
   "show"
+	"as"
 ] @keyword
 
 ; control flow
