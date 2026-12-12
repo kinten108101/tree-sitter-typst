@@ -29,7 +29,7 @@
       ]
     },
     "_multiline": {
-      "type": "PREC_RIGHT",
+      "type": "PREC_LEFT",
       "value": 0,
       "content": {
         "type": "SEQ",
@@ -386,21 +386,17 @@
       ]
     },
     "list_of_items": {
-      "type": "PREC_RIGHT",
+      "type": "PREC_LEFT",
       "value": 0,
       "content": {
         "type": "SEQ",
         "members": [
           {
             "type": "SYMBOL",
-            "name": "_content_lb"
-          },
-          {
-            "type": "SYMBOL",
             "name": "item"
           },
           {
-            "type": "PREC_RIGHT",
+            "type": "PREC_LEFT",
             "value": 0,
             "content": {
               "type": "REPEAT1",
