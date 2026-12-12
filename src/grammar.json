@@ -39,8 +39,16 @@
             "name": "list_of_items"
           },
           {
-            "type": "SYMBOL",
-            "name": "_content_lb"
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "SYMBOL",
+                "name": "_content_lb"
+              },
+              {
+                "type": "BLANK"
+              }
+            ]
           }
         ]
       }
