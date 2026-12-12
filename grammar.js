@@ -15,10 +15,7 @@ function content($) {
 			$._line_start_check,
 			repeat(choice($._content_lb, $._line_content)),
 		),
-		seq(
-			$._line_start_check,
-			$._multiline
-		)
+		$._multiline
 	);
 }
 
@@ -147,9 +144,10 @@ module.exports = grammar({
     ))),
 
     _indented: $ => seq($._indent, inside($), $._dedent),
-		list_of_items: $ => seq(
-			repeat1($.item)
-		),
+		list_of_items: $ => repeat1(seq(
+			$._line_start_check,
+			$.item
+		)),
     item: $ => seq(
       alias($._token_item, '-'),
       $._barrier,
