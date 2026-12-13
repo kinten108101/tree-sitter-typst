@@ -144,3 +144,6 @@
 
 ; comments
 (comment) @comment @spell
+
+(list_of_items
+	(item "-" @operator))
